@@ -5,7 +5,8 @@
 ## 📝 Table of Contents
 - [Escopo](#escopo)
 - [Developers](#developers)
-- [Funcionalidades e Regras de Negócio](#funcionalidades_e_regras_de_negocio)
+- [Funcionalidades](#funcionalidades)
+- [Regras de Negócio](#regras_de_negocio)
 - [Responsabilidades](#responsabilidades)
 
 ## Escopo ✅ <a name = "escopo" ></a>
@@ -18,10 +19,14 @@
 - David Gonçalves Mendes - 19/0056967 - Scrum Master
 - Matheus Braga Tourinho - 19/0018046
 
-## Funcionalidades e Regras de Negócio 📐 <a name = "funcionalidades_e_regras_de_negocio" ></a>
+## Funcionalidades 🤖 <a name = "funcionalidades" ></a>
+ - Formulário para responder questionário de avaliação dos docentes com relação as turmas em que ministram aulas
+
+## Regras de Negócio 📐 <a name = "regras_de_negocio" ></a>
 
  - Perguntas com resposta em escala numérica:
-    Devem ser selecionado um valor entre 1 e 5 (Discordo Totalmente, Discordo Parcialmente, Não sei/Não se Aplica, Concordo Parcialmente e Concordo Totalmente). Não é permitido deixar em branco.
+    - Devem ser selecionado um valor entre 1 e 5 (Discordo Totalmente, Discordo Parcialmente, Não sei/Não se Aplica, Concordo Parcialmente e Concordo Totalmente). 
+    - Não é permitido deixar em branco.
 
  - Perguntas com resposta em check-box:
     - Pode ser selecionado mais de uma. 
